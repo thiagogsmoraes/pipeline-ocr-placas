@@ -1,0 +1,21 @@
+Imagem: 18.JPG
+Segmentação: OK
+Origem/variante vencedora: full/cinza
+Placa real:        XDA5E50
+Placa reconhecida: XDA5E50
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do Tesseract ----
+TT
+
+BXDASESOM
+---- todas as tentativas ----
+  [              crop/cinza] BS
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] O
+  [              full/cinza] TTBXDASESOM
+  [               full/otsu] P
+  [         full/adaptativa] S
+  [         full/clahe_otsu] B
+  [    full/cinza_invertida] 

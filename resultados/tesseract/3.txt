@@ -1,0 +1,19 @@
+Imagem: 3.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/otsu
+Placa real:        IYZ2Z18
+Placa reconhecida: YZ2218
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+YZ221 8
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] YZ2218
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] 
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] TT

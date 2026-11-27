@@ -1,0 +1,19 @@
+Imagem: 16.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        UHK5055
+Placa reconhecida: UHK5055
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do Tesseract ----
+PUHK5055
+---- todas as tentativas ----
+  [              crop/cinza] PUHK5055
+  [               crop/otsu] TUHK5055
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] PUHK5055
+  [              full/cinza] FUHKDOSS
+  [               full/otsu] KO
+  [         full/adaptativa] VYJCORESUNASO9
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] LUHKDOSSJ

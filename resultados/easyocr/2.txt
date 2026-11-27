@@ -1,0 +1,20 @@
+Imagem: 2.JPG
+Segmentação: OK
+Origem/variante vencedora: full/clahe_otsu
+Placa real:        TAD0P66
+Placa reconhecida: LNA0J33
+Confiança média: 0.345
+Acertos: 1/7 (14.3%)  
+---- texto bruto do EasyOCR ----
+LN A0J33
+---- todas as tentativas ----
+  [              crop/cinza] (0.261) BRTADQ66CGASL
+  [               crop/otsu] (0.668) BRTA
+  [         crop/adaptativa] (0.277) TA6
+  [         crop/clahe_otsu] (0.985) BRTADP66
+  [    crop/cinza_invertida] (0.804) BRTAI
+  [              full/cinza] (0.287) DNI
+  [               full/otsu] (0.246) NEWICQBQ4VB
+  [         full/adaptativa] (0.317) NEN08
+  [         full/clahe_otsu] (0.345) LNA0J33
+  [    full/cinza_invertida] (0.476) NEC8TDHKX

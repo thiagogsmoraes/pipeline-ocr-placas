@@ -1,0 +1,20 @@
+Imagem: 5.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/adaptativa
+Placa real:        USQ0T32
+Placa reconhecida: OSU5D07
+Confiança média: 0.243
+Acertos: 1/7 (14.3%)  
+---- texto bruto do EasyOCR ----
+05 USDDT22
+---- todas as tentativas ----
+  [              crop/cinza] (0.439) BR0022A
+  [               crop/otsu] (0.000) 
+  [         crop/adaptativa] (0.243) 05USDDT22
+  [         crop/clahe_otsu] (0.169) QOL2
+  [    crop/cinza_invertida] (0.000) 
+  [              full/cinza] (0.000) 
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.198) 434U
+  [         full/clahe_otsu] (0.000) 
+  [    full/cinza_invertida] (0.000) 

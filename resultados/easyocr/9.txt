@@ -1,0 +1,20 @@
+Imagem: 9.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        AOA4J16
+Placa reconhecida: AOA4J16
+Confiança média: 0.779
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+BR A0A4J16 BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.779) BRA0A4J16BRASIL
+  [               crop/otsu] (0.765) BRA0A4J160RAJIL
+  [         crop/adaptativa] (0.486) BR40A316STL
+  [         crop/clahe_otsu] (0.603) BRA0A4J16BRA9IL
+  [    crop/cinza_invertida] (0.557) IBRA0A4J160RASIL
+  [              full/cinza] (0.203) AQ4J6
+  [               full/otsu] (0.563) AQA4J16
+  [         full/adaptativa] (0.256) AQA4J16
+  [         full/clahe_otsu] (0.378) AQA4J16
+  [    full/cinza_invertida] (0.538) AOA4J16

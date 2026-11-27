@@ -1,0 +1,20 @@
+Imagem: 16.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/clahe_otsu
+Placa real:        UHK5055
+Placa reconhecida: UHK5055
+Confiança média: 0.758
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+BR UHK5055 SIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.537) BRW4K5055BRASIL
+  [               crop/otsu] (0.543) WHK5055
+  [         crop/adaptativa] (0.721) BRU5055
+  [         crop/clahe_otsu] (0.758) BRUHK5055SIL
+  [    crop/cinza_invertida] (0.736) BRUHK5055ASIL
+  [              full/cinza] (0.357) W5055
+  [               full/otsu] (0.062) 44LA
+  [         full/adaptativa] (0.201) UN6055
+  [         full/clahe_otsu] (0.131) LWI5
+  [    full/cinza_invertida] (0.000) 

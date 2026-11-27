@@ -1,0 +1,25 @@
+Imagem: 20.JPG
+Segmentação: OK
+Origem/variante vencedora: full/clahe_otsu
+Placa real:        TGG1D44
+Placa reconhecida: TGG1O54
+Acertos: 5/7 (71.4%)  
+---- texto bruto do Tesseract ----
+23
+
+WW
+
+P
+
+TGG1OS4
+---- todas as tentativas ----
+  [              crop/cinza] THEG4
+  [               crop/otsu] TO2D44
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] TGGD44
+  [              full/cinza] 24WLGB
+  [               full/otsu] PWE
+  [         full/adaptativa] 2064
+  [         full/clahe_otsu] 23WWPTGG1OS4
+  [    full/cinza_invertida] 2WZT

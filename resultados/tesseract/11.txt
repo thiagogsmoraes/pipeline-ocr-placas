@@ -1,0 +1,25 @@
+Imagem: 11.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        MNL3U98
+Placa reconhecida: FABSMNCFUTG
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+FA
+
+B
+
+S
+
+MNCFUTG
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 98
+  [               full/otsu] 
+  [         full/adaptativa] FABSMNCFUTG
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

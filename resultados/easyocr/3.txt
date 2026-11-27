@@ -1,0 +1,20 @@
+Imagem: 3.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        IYZ2Z18
+Placa reconhecida: IYZ2Z18
+Confiança média: 0.724
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+BR IYZ2Z18 BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.724) BRIYZ2Z18BRASIL
+  [               crop/otsu] (0.654) BRIYZ2Z1800451L
+  [         crop/adaptativa] (0.979) BRTZZZT8
+  [         crop/clahe_otsu] (0.589) BRIYZ2Z18BRA311
+  [    crop/cinza_invertida] (0.655) BRIVZ2Z18BAASIL
+  [              full/cinza] (0.121) NZ2Z188
+  [               full/otsu] (0.243) 1Z2748
+  [         full/adaptativa] (0.262) IZ2Z18
+  [         full/clahe_otsu] (0.532) IZZZ18
+  [    full/cinza_invertida] (0.572) IV7ZZ18

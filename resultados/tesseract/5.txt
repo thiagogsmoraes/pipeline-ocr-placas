@@ -1,0 +1,23 @@
+Imagem: 5.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        USQ0T32
+Placa reconhecida: PS9
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+P
+
+S
+
+9
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] PS9
+  [         full/clahe_otsu] X72
+  [    full/cinza_invertida] 

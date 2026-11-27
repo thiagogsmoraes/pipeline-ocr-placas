@@ -1,0 +1,19 @@
+Imagem: 7.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        GXQ2J95
+Placa reconhecida: IOSD
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+IOSD
+---- todas as tentativas ----
+  [              crop/cinza] IOSD
+  [               crop/otsu] 
+  [         crop/adaptativa] 3DS
+  [         crop/clahe_otsu] JOD
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] ST
+  [         full/adaptativa] NN1
+  [         full/clahe_otsu] A
+  [    full/cinza_invertida] 

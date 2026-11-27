@@ -1,0 +1,20 @@
+Imagem: 20.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza_invertida
+Placa real:        TGG1D44
+Placa reconhecida: IOZ8R48
+Confiança média: 0.452
+Acertos: 1/7 (14.3%)  
+---- texto bruto do EasyOCR ----
+BR 7G6102 BRA8IL
+---- todas as tentativas ----
+  [              crop/cinza] (0.391) 3TGGIDZZBRAS
+  [               crop/otsu] (0.130) T6G63D6Z0K4804
+  [         crop/adaptativa] (0.902) TGGID
+  [         crop/clahe_otsu] (0.125) 76610Z04A8040
+  [    crop/cinza_invertida] (0.452) BR7G6102BRA8IL
+  [              full/cinza] (0.026) TGSNLZ
+  [               full/otsu] (0.126) BIW21
+  [         full/adaptativa] (0.147) GG1044
+  [         full/clahe_otsu] (0.432) 2149124419
+  [    full/cinza_invertida] (0.000) 

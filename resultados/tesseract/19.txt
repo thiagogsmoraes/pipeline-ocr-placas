@@ -1,0 +1,19 @@
+Imagem: 19.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        ESI4I93
+Placa reconhecida: T4193
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+T4193
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] T4193
+  [         full/clahe_otsu] 4
+  [    full/cinza_invertida] 

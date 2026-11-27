@@ -1,0 +1,20 @@
+Imagem: 1.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/clahe_otsu
+Placa real:        IFA1T95
+Placa reconhecida: IFA1T95
+Confiança média: 0.723
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+AR IFA1T95
+---- todas as tentativas ----
+  [              crop/cinza] (0.695) BRI41T28RASTL
+  [               crop/otsu] (0.775) BRI
+  [         crop/adaptativa] (0.196) BRIFATT26
+  [         crop/clahe_otsu] (0.723) ARIFA1T95
+  [    crop/cinza_invertida] (0.932) BRIFL
+  [              full/cinza] (0.123) JATP5
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.298) FA1T2S
+  [         full/clahe_otsu] (0.115) HF41T2
+  [    full/cinza_invertida] (0.000) 

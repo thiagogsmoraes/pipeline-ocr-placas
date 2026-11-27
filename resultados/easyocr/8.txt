@@ -1,0 +1,20 @@
+Imagem: 8.JPG
+Segmentação: OK
+Origem/variante vencedora: full/cinza_invertida
+Placa real:        XHY6U29
+Placa reconhecida: UUUUUUU
+Confiança média: 0.956
+Acertos: 1/7 (14.3%)  
+---- texto bruto do EasyOCR ----
+UUUUUUU
+---- todas as tentativas ----
+  [              crop/cinza] (0.587) RRXHV6129BRASIL
+  [               crop/otsu] (0.830) BRASIL
+  [         crop/adaptativa] (0.546) IPRXV6129
+  [         crop/clahe_otsu] (0.603) XHM6829BRASIL
+  [    crop/cinza_invertida] (0.942) RPBRASIL
+  [              full/cinza] (0.529) UUUUUUUXG42P
+  [               full/otsu] (0.463) JUUUUUUU
+  [         full/adaptativa] (0.430) 2UUUUUUXH6U2Y
+  [         full/clahe_otsu] (0.651) UUUU129
+  [    full/cinza_invertida] (0.956) UUUUUUU

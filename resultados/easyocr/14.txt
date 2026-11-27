@@ -1,0 +1,20 @@
+Imagem: 14.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        PHI8H00
+Placa reconhecida: HBH8R45
+Confiança média: 0.814
+Acertos: 1/7 (14.3%)  
+---- texto bruto do EasyOCR ----
+BR PHHBH BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.814) BRPHHBHBRASIL
+  [               crop/otsu] (0.523) BRPHI8HOO0RAJIL
+  [         crop/adaptativa] (0.612) BRPHI8HTT
+  [         crop/clahe_otsu] (0.591) BRPHI8OGBRASI
+  [    crop/cinza_invertida] (0.582) BRPHI8HOOBRASTL
+  [              full/cinza] (0.363) PHBO
+  [               full/otsu] (0.300) PHIBHQQ
+  [         full/adaptativa] (0.130) LPQBN
+  [         full/clahe_otsu] (0.529) PHI8H
+  [    full/cinza_invertida] (0.339) PHIBHD

@@ -1,0 +1,19 @@
+Imagem: 9.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        AOA4J16
+Placa reconhecida: AOA1I16
+Acertos: 5/7 (71.4%)  
+---- texto bruto do Tesseract ----
+AOALI16
+---- todas as tentativas ----
+  [              crop/cinza] AOALI16
+  [               crop/otsu] AOAGI16
+  [         crop/adaptativa] ROALG46
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] AOAGJI16
+  [              full/cinza] 2
+  [               full/otsu] 
+  [         full/adaptativa] TTLL
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

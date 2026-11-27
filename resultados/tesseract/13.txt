@@ -1,0 +1,19 @@
+Imagem: 13.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/adaptativa
+Placa real:        ABP8Q89
+Placa reconhecida: ABP5O55
+Acertos: 3/7 (42.9%)  
+---- texto bruto do Tesseract ----
+ABPSOSS
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] ABPSOSS
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] VTST7ABPBUSD
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

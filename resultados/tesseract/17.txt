@@ -1,0 +1,19 @@
+Imagem: 17.JPG
+Segmentação: OK
+Origem/variante vencedora: full/cinza
+Placa real:        NZQ3M77
+Placa reconhecida: RNAOSHZ
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+RNAOSHZ
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] LNZOSH77
+  [         crop/clahe_otsu] CNZOSM77
+  [    crop/cinza_invertida] 
+  [              full/cinza] RNAOSHZ
+  [               full/otsu] 
+  [         full/adaptativa] N
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

@@ -1,0 +1,20 @@
+Imagem: 19.JPG
+Segmentação: OK
+Origem/variante vencedora: full/cinza_invertida
+Placa real:        ESI4I93
+Placa reconhecida: RCH5Z12
+Confiança média: 0.387
+Acertos: 0/7 (0.0%)  
+---- texto bruto do EasyOCR ----
+MARC HSZ1Z
+---- todas as tentativas ----
+  [              crop/cinza] (0.053) ES129
+  [               crop/otsu] (0.302) ES14193
+  [         crop/adaptativa] (0.141) MRESLE123
+  [         crop/clahe_otsu] (0.310) EST412
+  [    crop/cinza_invertida] (0.268) ES14193
+  [              full/cinza] (0.066) HRARHGVOHSEE
+  [               full/otsu] (0.094) ESO
+  [         full/adaptativa] (0.366) ES3
+  [         full/clahe_otsu] (0.167) MAITCCCIS4O
+  [    full/cinza_invertida] (0.387) MARCHSZ1Z

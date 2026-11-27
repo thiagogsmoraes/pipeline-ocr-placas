@@ -1,0 +1,20 @@
+Imagem: 12.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        JET7G88
+Placa reconhecida: JET7G88
+Confiança média: 0.991
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+JET7G88
+---- todas as tentativas ----
+  [              crop/cinza] (0.725) BRE77G88RASIL
+  [               crop/otsu] (0.561) JETZG88ML
+  [         crop/adaptativa] (0.393) JTZG88
+  [         crop/clahe_otsu] (0.373) JET7G88B8IL
+  [    crop/cinza_invertida] (0.564) JET7G888A4SE
+  [              full/cinza] (0.401) L17G88
+  [               full/otsu] (0.182) L17G88JS
+  [         full/adaptativa] (0.991) JET7G88
+  [         full/clahe_otsu] (0.778) JET7G88
+  [    full/cinza_invertida] (0.485) JET7G883

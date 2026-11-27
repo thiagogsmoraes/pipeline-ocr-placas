@@ -1,0 +1,20 @@
+Imagem: 6.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        TYL3X75
+Placa reconhecida: ABR7Y13
+Confiança média: 0.421
+Acertos: 0/7 (0.0%)  
+---- texto bruto do EasyOCR ----
+ABR TYL3XZS BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.421) ABRTYL3XZSBRASIL
+  [               crop/otsu] (0.000) 
+  [         crop/adaptativa] (0.670) BRTL3XZ6
+  [         crop/clahe_otsu] (0.420) BRTL3XZSNKA071
+  [    crop/cinza_invertida] (1.000) 5
+  [              full/cinza] (0.154) TYL3XZS
+  [               full/otsu] (0.690) 1
+  [         full/adaptativa] (0.344) TYL3XZS
+  [         full/clahe_otsu] (0.129) YFEESULL3X75
+  [    full/cinza_invertida] (0.000) 

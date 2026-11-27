@@ -1,0 +1,20 @@
+Imagem: 17.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/adaptativa
+Placa real:        NZQ3M77
+Placa reconhecida: RNZ0377
+Confiança média: 0.436
+Acertos: 2/7 (28.6%)  
+---- texto bruto do EasyOCR ----
+9R NZQ377
+---- todas as tentativas ----
+  [              crop/cinza] (0.796) BRNZQ3ZZ
+  [               crop/otsu] (0.460) NZQTZ
+  [         crop/adaptativa] (0.436) 9RNZQ377
+  [         crop/clahe_otsu] (0.606) BRNZQ3ZZ
+  [    crop/cinza_invertida] (0.299) NZQ3MNZ7
+  [              full/cinza] (0.840) LNZQZZ
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.085) L0N
+  [         full/clahe_otsu] (0.210) LL
+  [    full/cinza_invertida] (0.000) 

@@ -1,0 +1,19 @@
+Imagem: 6.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/adaptativa
+Placa real:        TYL3X75
+Placa reconhecida: WTY1S75
+Acertos: 2/7 (28.6%)  
+---- texto bruto do Tesseract ----
+WTYLS7S
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] AF
+  [         crop/adaptativa] WTYLS7S
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] O
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

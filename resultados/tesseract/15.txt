@@ -1,0 +1,19 @@
+Imagem: 15.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        THY7E19
+Placa reconhecida: THY7E19
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do Tesseract ----
+PTHY7E19
+---- todas as tentativas ----
+  [              crop/cinza] PTHY7E19
+  [               crop/otsu] PTHY7E19
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] PTHY7E19
+  [              full/cinza] THV7E
+  [               full/otsu] E
+  [         full/adaptativa] 7FS3
+  [         full/clahe_otsu] 5NY
+  [    full/cinza_invertida] TAY7E9

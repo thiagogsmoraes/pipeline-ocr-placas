@@ -1,0 +1,19 @@
+Imagem: 10.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        PDU7G22
+Placa reconhecida: PBU7G22
+Acertos: 6/7 (85.7%)  
+---- texto bruto do Tesseract ----
+PBU7G22
+---- todas as tentativas ----
+  [              crop/cinza] PBU7G22
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] LAMR7G22J
+  [         full/adaptativa] L22D
+  [         full/clahe_otsu] 
+  [    full/cinza_invertida] 

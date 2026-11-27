@@ -1,0 +1,19 @@
+Imagem: 1.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        IFA1T95
+Placa reconhecida: TPA1T95
+Acertos: 5/7 (71.4%)  
+---- texto bruto do Tesseract ----
+TPA1T95
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] EB
+  [               full/otsu] EG4
+  [         full/adaptativa] TPA1T95
+  [         full/clahe_otsu] 2S793
+  [    full/cinza_invertida] 

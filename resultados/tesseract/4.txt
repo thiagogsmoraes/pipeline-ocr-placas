@@ -1,0 +1,23 @@
+Imagem: 4.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        QOW9N47
+Placa reconhecida: 9LSS
+Acertos: 0/7 (0.0%)  
+---- texto bruto do Tesseract ----
+9
+
+L
+
+SS
+---- todas as tentativas ----
+  [              crop/cinza] A
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] FA
+  [               full/otsu] SA
+  [         full/adaptativa] 9LSS
+  [         full/clahe_otsu] H
+  [    full/cinza_invertida] WSSS

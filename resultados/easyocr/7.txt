@@ -1,0 +1,20 @@
+Imagem: 7.JPG
+Segmentação: OK
+Origem/variante vencedora: full/adaptativa
+Placa real:        GXQ2J95
+Placa reconhecida: 6X42225
+Confiança média: 0.543
+Acertos: 3/7 (42.9%)  
+---- texto bruto do EasyOCR ----
+6X42225
+---- todas as tentativas ----
+  [              crop/cinza] (0.925) 125
+  [               crop/otsu] (0.921) J95
+  [         crop/adaptativa] (0.892) 3
+  [         crop/clahe_otsu] (0.518) 195
+  [    crop/cinza_invertida] (0.881) J95
+  [              full/cinza] (0.235) LXO2J25
+  [               full/otsu] (0.507) GOEA
+  [         full/adaptativa] (0.543) 6X42225
+  [         full/clahe_otsu] (0.299) G125
+  [    full/cinza_invertida] (0.160) GXQZA26113

@@ -1,0 +1,20 @@
+Imagem: 15.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        THY7E19
+Placa reconhecida: THY2E12
+Confiança média: 0.831
+Acertos: 5/7 (71.4%)  
+---- texto bruto do EasyOCR ----
+BR THYZE12 BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.831) BRTHYZE12BRASIL
+  [               crop/otsu] (0.474) BRTHWZET2KA
+  [         crop/adaptativa] (0.320) BRTNYZE12
+  [         crop/clahe_otsu] (0.580) RTHYZET9BKA5IL
+  [    crop/cinza_invertida] (0.721) BRTHYZ12RA51L
+  [              full/cinza] (0.422) THVZE42
+  [               full/otsu] (0.122) LT7EJP
+  [         full/adaptativa] (0.034) CIATR74G
+  [         full/clahe_otsu] (0.132) LWEIU
+  [    full/cinza_invertida] (0.741) THYZE12

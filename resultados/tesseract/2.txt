@@ -1,0 +1,23 @@
+Imagem: 2.JPG
+Segmentação: OK
+Origem/variante vencedora: full/clahe_otsu
+Placa real:        TAD0P66
+Placa reconhecida: TNU0E55
+Acertos: 2/7 (28.6%)  
+---- texto bruto do Tesseract ----
+PTNUOESSL
+
+F
+
+PP A
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] 
+  [         crop/adaptativa] TABEPGG6
+  [         crop/clahe_otsu] 
+  [    crop/cinza_invertida] 
+  [              full/cinza] 
+  [               full/otsu] 
+  [         full/adaptativa] OSAE
+  [         full/clahe_otsu] PTNUOESSLFPPA
+  [    full/cinza_invertida] 5

@@ -1,0 +1,19 @@
+Imagem: 8.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/clahe_otsu
+Placa real:        XHY6U29
+Placa reconhecida: XHY5H29
+Acertos: 5/7 (71.4%)  
+---- texto bruto do Tesseract ----
+XHYSH29I
+---- todas as tentativas ----
+  [              crop/cinza] BXHY6129BRASIL7
+  [               crop/otsu] 
+  [         crop/adaptativa] 
+  [         crop/clahe_otsu] XHYSH29I
+  [    crop/cinza_invertida] 
+  [              full/cinza] YUUEXHY6U299
+  [               full/otsu] JUUUUUUL
+  [         full/adaptativa] MOU4
+  [         full/clahe_otsu] ZJUUUUUU4
+  [    full/cinza_invertida] JUUUUULLV

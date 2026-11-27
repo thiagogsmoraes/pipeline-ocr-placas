@@ -1,0 +1,20 @@
+Imagem: 10.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        PDU7G22
+Placa reconhecida: PDA2622
+Confiança média: 0.598
+Acertos: 4/7 (57.1%)  
+---- texto bruto do EasyOCR ----
+BR PD42622 BRASI
+---- todas as tentativas ----
+  [              crop/cinza] (0.598) BRPD42622BRASI
+  [               crop/otsu] (0.501) PDUZC228RA3L
+  [         crop/adaptativa] (0.761) BRPEZ
+  [         crop/clahe_otsu] (0.464) PDW7G22BRAJ
+  [    crop/cinza_invertida] (0.362) BBANETPDU722BRAS4I
+  [              full/cinza] (0.416) PQ422L
+  [               full/otsu] (0.202) 1VH
+  [         full/adaptativa] (0.296) P0U7622
+  [         full/clahe_otsu] (0.525) 17G22
+  [    full/cinza_invertida] (0.160) 772147D204

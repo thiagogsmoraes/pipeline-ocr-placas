@@ -1,0 +1,19 @@
+Imagem: 14.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/otsu
+Placa real:        PHI8H00
+Placa reconhecida: PHI8HUU
+Acertos: 5/7 (71.4%)  
+---- texto bruto do Tesseract ----
+PHI8HUU
+---- todas as tentativas ----
+  [              crop/cinza] 
+  [               crop/otsu] PHI8HUU
+  [         crop/adaptativa] PHI8HE
+  [         crop/clahe_otsu] PHISHUU
+  [    crop/cinza_invertida] 
+  [              full/cinza] HOG
+  [               full/otsu] LT
+  [         full/adaptativa] 
+  [         full/clahe_otsu] 7TO
+  [    full/cinza_invertida] 

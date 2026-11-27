@@ -1,0 +1,20 @@
+Imagem: 4.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/otsu
+Placa real:        QOW9N47
+Placa reconhecida: QOW0N17
+Confiança média: 0.470
+Acertos: 5/7 (71.4%)  
+---- texto bruto do EasyOCR ----
+QOWQNL7
+---- todas as tentativas ----
+  [              crop/cinza] (0.486) QOWI4Z
+  [               crop/otsu] (0.470) QOWQNL7
+  [         crop/adaptativa] (0.443) QOHINLZ
+  [         crop/clahe_otsu] (0.393) QOVSNLZ
+  [    crop/cinza_invertida] (0.531) Q19N7
+  [              full/cinza] (0.000) 
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.050) LTCD
+  [         full/clahe_otsu] (0.268) WTL
+  [    full/cinza_invertida] (0.091) T0QUNBNLS

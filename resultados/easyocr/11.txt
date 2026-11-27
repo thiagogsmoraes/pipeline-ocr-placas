@@ -1,0 +1,20 @@
+Imagem: 11.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza_invertida
+Placa real:        MNL3U98
+Placa reconhecida: MNL3U98
+Confiança média: 0.841
+Acertos: 7/7 (100.0%)  PLACA CORRETA
+---- texto bruto do EasyOCR ----
+MNL3U98
+---- todas as tentativas ----
+  [              crop/cinza] (0.617) M3U8
+  [               crop/otsu] (0.314) NNL3498
+  [         crop/adaptativa] (0.500) MNL3W98
+  [         crop/clahe_otsu] (0.299) MNL3428
+  [    crop/cinza_invertida] (0.841) MNL3U98
+  [              full/cinza] (0.619) L3428
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.020) MYIU90
+  [         full/clahe_otsu] (0.217) JA
+  [    full/cinza_invertida] (0.072) LCJI

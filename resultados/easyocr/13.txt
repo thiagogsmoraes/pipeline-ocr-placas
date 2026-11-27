@@ -1,0 +1,20 @@
+Imagem: 13.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza_invertida
+Placa real:        ABP8Q89
+Placa reconhecida: ABP8082
+Confiança média: 0.896
+Acertos: 5/7 (71.4%)  
+---- texto bruto do EasyOCR ----
+ABP8082
+---- todas as tentativas ----
+  [              crop/cinza] (0.695) BRABP8082BRAS
+  [               crop/otsu] (0.669) BRABP80820R4MIL
+  [         crop/adaptativa] (0.175) J0RABP8082
+  [         crop/clahe_otsu] (0.635) BRABP8Q820RA512
+  [    crop/cinza_invertida] (0.896) ABP8082
+  [              full/cinza] (0.191) HE2982
+  [               full/otsu] (0.036) AEEET
+  [         full/adaptativa] (0.288) ABPQ22
+  [         full/clahe_otsu] (0.147) ABPPEB8
+  [    full/cinza_invertida] (0.208) ABPBQ89

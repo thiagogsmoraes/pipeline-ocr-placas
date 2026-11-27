@@ -1,0 +1,20 @@
+Imagem: 18.JPG
+Segmentação: OK
+Origem/variante vencedora: crop/cinza
+Placa real:        XDA5E50
+Placa reconhecida: BRASIL
+Confiança média: 0.920
+Acertos: 0/7 (0.0%)  
+---- texto bruto do EasyOCR ----
+BRASIL
+---- todas as tentativas ----
+  [              crop/cinza] (0.920) BRASIL
+  [               crop/otsu] (0.200) AJ
+  [         crop/adaptativa] (0.000) 
+  [         crop/clahe_otsu] (0.321) XSIL
+  [    crop/cinza_invertida] (0.498) 3RASIL
+  [              full/cinza] (0.255) XA5ES6
+  [               full/otsu] (0.000) 
+  [         full/adaptativa] (0.176) 1U551
+  [         full/clahe_otsu] (0.000) 
+  [    full/cinza_invertida] (0.000) 
